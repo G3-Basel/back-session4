@@ -206,7 +206,7 @@ echo "# back-session4" >> README.md
 6-git push -u origin main  //upload on github
 git add README.md
 git commit -m "first commit"
-git branch -M main
+git branch -M main  //switch from master to main
 git remote add origin https://github.com/G3-Basel/back-session4.git
 git push -u origin main //github
 
