@@ -214,5 +214,7 @@ git push -u origin main //github
 git remote add origin https://github.com/G3-Basel/back-session4.git
 git branch -M main
 git push -u origin main 
+
+git pull     //other employee's modifications
 */
 ?>
